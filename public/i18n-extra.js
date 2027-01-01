@@ -1,6 +1,6 @@
 Object.assign(window.XGUNNER_I18N, {
   en: {
-    menu: "Menu", language: "Language", buy: "Buy now", copy: "Copy", copied: "Copied",
+    menu: "Menu", language: "Language", buy: "Buy now", copy: "Copy", copied: "Copied", copyLink: "Copy brand site link",
     navHome: "Home", navSetup: "Setup", navFaq: "FAQ", navPress: "Press", navKit: "Share kit",
     kicker: "2.4G wireless shooting game controller",
     heroTitle: "The arcade light gun, now wireless.",
@@ -75,9 +75,9 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "Name the category first", rule1Body: "The first sentence should say this is a wireless light-gun game controller for aiming at shooting games on a screen.",
     rule2Title: "Use real product photos", rule2Body: "Use official unboxing shots or real gameplay. Avoid battlefield scenes and public handling.",
     rule3Title: "Send people to the official store", rule3Body: "Buying and downloads should point to hwhxg.com. Spell the brand XGUNNER.",
-    short: "XGUNNER is a 2.4G wireless light-gun game controller with 4-point infrared tracking for shooting games on modern TVs and monitors. Official store: https://hwhxg.com/",
-    social: "Everyone knows a game controller. Far fewer people know a wireless light gun exists.\n\nXGUNNER brings arcade shooting to the living room: 2.4G wireless, 4-point infrared aiming, vibration feedback, and single or dual packs.\n\nIt is a game controller, not a weapon, and games are not included.\nSee it at https://hwhxg.com/\n#XGUNNER #LightGun #Arcade #GameController",
-    video: "Most people know gamepads. Fewer know there is already a wireless light gun.\nThis is XGUNNER. Put the lights on the four corners of the screen, plug in the receiver, and aim at a shooting game.\nIt cannot fire anything. It is only a game controller.\nIf you want arcade shooting in the living room, look up XGUNNER at hwhxg.com.",
-    forum: "Sharing a wireless light-gun controller: XGUNNER. It uses 2.4G plus 4-point infrared tracking for shooting games that accept mouse aim. The config app is currently Windows. Games are not included. Store and downloads: https://hwhxg.com/"
+    short: "XGUNNER is a 2.4G wireless light-gun game controller with 4-point infrared tracking for shooting games on modern TVs and monitors. Learn more: https://xgunner-lightgun.apps.grok.bot Buy: https://hwhxg.com/",
+    social: "Everyone knows a game controller. Far fewer people know a wireless light gun exists.\n\nXGUNNER brings arcade shooting to the living room: 2.4G wireless, 4-point infrared aiming, vibration feedback, and single or dual packs.\n\nIt is a game controller, not a weapon, and games are not included.\nLearn more: https://xgunner-lightgun.apps.grok.bot\nBuy: https://hwhxg.com/\n#XGUNNER #LightGun #Arcade #GameController",
+    video: "Most people know gamepads. Fewer know there is already a wireless light gun.\nThis is XGUNNER. Put the lights on the four corners of the screen, plug in the receiver, and aim at a shooting game.\nIt cannot fire anything. It is only a game controller.\nLearn more at xgunner-lightgun.apps.grok.bot and buy at hwhxg.com.",
+    forum: "Sharing a wireless light-gun controller: XGUNNER. It uses 2.4G plus 4-point infrared tracking for shooting games that accept mouse aim. The config app is currently Windows. Games are not included. Intro: https://xgunner-lightgun.apps.grok.bot Store: https://hwhxg.com/"
   }
 });

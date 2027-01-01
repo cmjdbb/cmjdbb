@@ -1,6 +1,6 @@
 Object.assign(window.XGUNNER_I18N, {
   de: {
-    menu: "Menü", language: "Sprache", buy: "Jetzt kaufen", copy: "Kopieren", copied: "Kopiert",
+    menu: "Menü", language: "Sprache", buy: "Jetzt kaufen", copy: "Kopieren", copied: "Kopiert", copyLink: "Link zur Markenseite kopieren",
     navHome: "Start", navSetup: "Einrichtung", navFaq: "FAQ", navPress: "Presse", navKit: "Share-Kit",
     kicker: "2.4G kabelloser Shooter-Controller",
     heroTitle: "Die Arcade-Lightgun, jetzt kabellos.",
@@ -75,13 +75,13 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "Zuerst die Kategorie nennen", rule1Body: "Der erste Satz soll sagen: kabelloser Lightgun-Gamecontroller zum Zielen auf Shooter am Bildschirm.",
     rule2Title: "Echte Produktfotos", rule2Body: "Offizielle Unboxing-Fotos oder echtes Gameplay nutzen.",
     rule3Title: "Zum offiziellen Store führen", rule3Body: "Kauf und Downloads auf hwhxg.com. Schreibweise XGUNNER.",
-    short: "XGUNNER ist ein 2.4G kabelloser Lightgun-Gamecontroller mit 4-Punkt-Infrarot für Shooter auf modernen TVs und Monitoren. Store: https://hwhxg.com/",
-    social: "Jeder kennt ein Gamepad. Viel weniger kennen eine kabellose Lightgun.\n\nXGUNNER bringt Arcade-Shooter ins Wohnzimmer: 2.4G, 4-Punkt-Infrarot, Vibration, Einzel- oder Dual-Pack.\n\nGamecontroller, keine Waffe, keine Spiele enthalten.\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "Viele kennen Gamepads. Wenige wissen, dass es schon eine kabellose Lightgun gibt.\nDas ist XGUNNER. Leuchten an die vier Ecken, Empfänger einstecken, auf den Shooter zielen.\nEs verschießt nichts. Es ist nur ein Gamecontroller.\nXGUNNER auf hwhxg.com.",
-    forum: "Kurze Vorstellung: XGUNNER, ein kabelloser Lightgun-Controller mit 2.4G und 4-Punkt-Infrarot für Shooter mit Mausziel. Config-App derzeit Windows. Keine Spiele enthalten. https://hwhxg.com/"
+    short: "XGUNNER ist ein 2.4G kabelloser Lightgun-Gamecontroller mit 4-Punkt-Infrarot für Shooter auf modernen TVs und Monitoren. Mehr: https://xgunner-lightgun.apps.grok.bot Kaufen: https://hwhxg.com/",
+    social: "Jeder kennt ein Gamepad. Viel weniger kennen eine kabellose Lightgun.\n\nXGUNNER bringt Arcade-Shooter ins Wohnzimmer: 2.4G, 4-Punkt-Infrarot, Vibration, Einzel- oder Dual-Pack.\n\nGamecontroller, keine Waffe, keine Spiele enthalten.\nMehr: https://xgunner-lightgun.apps.grok.bot\nKaufen: https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "Viele kennen Gamepads. Wenige wissen, dass es schon eine kabellose Lightgun gibt.\nDas ist XGUNNER. Leuchten an die vier Ecken, Empfänger einstecken, auf den Shooter zielen.\nEs verschießt nichts. Es ist nur ein Gamecontroller.\nMehr auf xgunner-lightgun.apps.grok.bot, kaufen auf hwhxg.com.",
+    forum: "Kurze Vorstellung: XGUNNER, ein kabelloser Lightgun-Controller mit 2.4G und 4-Punkt-Infrarot für Shooter mit Mausziel. Config-App derzeit Windows. Keine Spiele enthalten. Infos: https://xgunner-lightgun.apps.grok.bot Store: https://hwhxg.com/"
   },
   fr: {
-    menu: "Menu", language: "Langue", buy: "Acheter", copy: "Copier", copied: "Copié",
+    menu: "Menu", language: "Langue", buy: "Acheter", copy: "Copier", copied: "Copié", copyLink: "Copier le lien du site",
     navHome: "Accueil", navSetup: "Installation", navFaq: "FAQ", navPress: "Presse", navKit: "Kit de partage",
     kicker: "Manette de tir sans fil 2.4G",
     heroTitle: "Le light gun d'arcade, désormais sans fil.",
@@ -156,13 +156,13 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "Nommer la catégorie d'abord", rule1Body: "La première phrase doit dire : manette light gun sans fil pour viser des jeux de tir à l'écran.",
     rule2Title: "Photos produit réelles", rule2Body: "Photos d'unboxing officielles ou vrai gameplay.",
     rule3Title: "Renvoyer vers la boutique", rule3Body: "Achat et téléchargements vers hwhxg.com. Orthographe XGUNNER.",
-    short: "XGUNNER est une manette light gun sans fil 2.4G avec suivi infrarouge 4 points pour les jeux de tir sur TV et moniteurs modernes. Boutique : https://hwhxg.com/",
-    social: "Tout le monde connaît une manette. Beaucoup moins savent qu'il existe un light gun sans fil.\n\nXGUNNER ramène le tir d'arcade au salon : 2.4G, infrarouge 4 points, vibration, pack simple ou duo.\n\nManette de jeu, pas une arme, jeux non inclus.\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "Beaucoup connaissent les manettes. Peu savent qu'un light gun sans fil existe déjà.\nVoici XGUNNER. Lumières aux quatre coins, récepteur branché, visez un jeu de tir.\nIl ne tire rien. C'est seulement une manette.\nVoir XGUNNER sur hwhxg.com.",
-    forum: "Présentation rapide : XGUNNER, manette light gun sans fil 2.4G avec infrarouge 4 points pour les jeux de tir à la souris. Appli Windows pour l'instant. Jeux non inclus. https://hwhxg.com/"
+    short: "XGUNNER est une manette light gun sans fil 2.4G avec suivi infrarouge 4 points pour les jeux de tir sur TV et moniteurs modernes. En savoir plus : https://xgunner-lightgun.apps.grok.bot Acheter : https://hwhxg.com/",
+    social: "Tout le monde connaît une manette. Beaucoup moins savent qu'il existe un light gun sans fil.\n\nXGUNNER ramène le tir d'arcade au salon : 2.4G, infrarouge 4 points, vibration, pack simple ou duo.\n\nManette de jeu, pas une arme, jeux non inclus.\nEn savoir plus : https://xgunner-lightgun.apps.grok.bot\nAcheter : https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "Beaucoup connaissent les manettes. Peu savent qu'un light gun sans fil existe déjà.\nVoici XGUNNER. Lumières aux quatre coins, récepteur branché, visez un jeu de tir.\nIl ne tire rien. C'est seulement une manette.\nInfos sur xgunner-lightgun.apps.grok.bot, achat sur hwhxg.com.",
+    forum: "Présentation rapide : XGUNNER, manette light gun sans fil 2.4G avec infrarouge 4 points pour les jeux de tir à la souris. Appli Windows pour l'instant. Jeux non inclus. Infos : https://xgunner-lightgun.apps.grok.bot Boutique : https://hwhxg.com/"
   },
   es: {
-    menu: "Menú", language: "Idioma", buy: "Comprar", copy: "Copiar", copied: "Copiado",
+    menu: "Menú", language: "Idioma", buy: "Comprar", copy: "Copiar", copied: "Copiado", copyLink: "Copiar enlace del sitio",
     navHome: "Inicio", navSetup: "Instalación", navFaq: "FAQ", navPress: "Prensa", navKit: "Kit para compartir",
     kicker: "Mando de disparo inalámbrico 2.4G",
     heroTitle: "La light gun arcade, ahora sin cable.",
@@ -237,13 +237,13 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "Nombra primero la categoría", rule1Body: "La primera frase debe decir: mando light gun inalámbrico para apuntar a juegos de disparo en pantalla.",
     rule2Title: "Fotos reales del producto", rule2Body: "Usa unboxing oficial o gameplay real.",
     rule3Title: "Lleva a la tienda oficial", rule3Body: "Compra y descargas en hwhxg.com. Marca XGUNNER.",
-    short: "XGUNNER es un mando light gun inalámbrico 2.4G con seguimiento infrarrojo de 4 puntos para juegos de disparo en TV y monitores modernos. Tienda: https://hwhxg.com/",
-    social: "Todo el mundo conoce un mando. Mucha menos gente sabe que existe una light gun inalámbrica.\n\nXGUNNER lleva el disparo arcade al salón: 2.4G, infrarrojo de 4 puntos, vibración y packs individual o dual.\n\nEs un mando, no un arma, y no incluye juegos.\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "Mucha gente conoce los mandos. Poca sabe que ya existe una light gun inalámbrica.\nEsto es XGUNNER. Luces en las cuatro esquinas, receptor conectado y apunta a un juego de disparo.\nNo dispara nada. Es solo un mando.\nMira XGUNNER en hwhxg.com.",
-    forum: "Presentación breve: XGUNNER, mando light gun inalámbrico 2.4G con infrarrojo de 4 puntos para juegos de disparo con ratón. La app es Windows por ahora. No incluye juegos. https://hwhxg.com/"
+    short: "XGUNNER es un mando light gun inalámbrico 2.4G con seguimiento infrarrojo de 4 puntos para juegos de disparo en TV y monitores modernos. Más info: https://xgunner-lightgun.apps.grok.bot Comprar: https://hwhxg.com/",
+    social: "Todo el mundo conoce un mando. Mucha menos gente sabe que existe una light gun inalámbrica.\n\nXGUNNER lleva el disparo arcade al salón: 2.4G, infrarrojo de 4 puntos, vibración y packs individual o dual.\n\nEs un mando, no un arma, y no incluye juegos.\nMás info: https://xgunner-lightgun.apps.grok.bot\nComprar: https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "Mucha gente conoce los mandos. Poca sabe que ya existe una light gun inalámbrica.\nEsto es XGUNNER. Luces en las cuatro esquinas, receptor conectado y apunta a un juego de disparo.\nNo dispara nada. Es solo un mando.\nMás info en xgunner-lightgun.apps.grok.bot y compra en hwhxg.com.",
+    forum: "Presentación breve: XGUNNER, mando light gun inalámbrico 2.4G con infrarrojo de 4 puntos para juegos de disparo con ratón. La app es Windows por ahora. No incluye juegos. Info: https://xgunner-lightgun.apps.grok.bot Tienda: https://hwhxg.com/"
   },
   pt: {
-    menu: "Menu", language: "Idioma", buy: "Comprar", copy: "Copiar", copied: "Copiado",
+    menu: "Menu", language: "Idioma", buy: "Comprar", copy: "Copiar", copied: "Copiado", copyLink: "Copiar link do site",
     navHome: "Início", navSetup: "Instalação", navFaq: "FAQ", navPress: "Imprensa", navKit: "Kit de divulgação",
     kicker: "Controle de tiro sem fio 2.4G",
     heroTitle: "A light gun de arcade, agora sem fio.",
@@ -318,9 +318,9 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "Diga primeiro a categoria", rule1Body: "A primeira frase deve dizer: controle light gun sem fio para mirar jogos de tiro na tela.",
     rule2Title: "Fotos reais do produto", rule2Body: "Use unboxing oficial ou gameplay real.",
     rule3Title: "Leve à loja oficial", rule3Body: "Compra e downloads em hwhxg.com. Marca XGUNNER.",
-    short: "XGUNNER é um controle light gun sem fio 2.4G com rastreamento infravermelho de 4 pontos para jogos de tiro em TVs e monitores modernos. Loja: https://hwhxg.com/",
-    social: "Todo mundo conhece um controle. Bem menos gente sabe que existe uma light gun sem fio.\n\nXGUNNER leva o tiro de arcade para a sala: 2.4G, infravermelho de 4 pontos, vibração e pacotes simples ou dual.\n\nÉ um controle, não uma arma, e não inclui jogos.\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "Muita gente conhece controles. Pouca gente sabe que já existe uma light gun sem fio.\nIsto é o XGUNNER. Luzes nos quatro cantos, receptor ligado, mire um jogo de tiro.\nNão dispara nada. É só um controle.\nVeja o XGUNNER em hwhxg.com.",
-    forum: "Apresentação rápida: XGUNNER, controle light gun sem fio 2.4G com infravermelho de 4 pontos para jogos de tiro com mouse. O app ainda é Windows. Jogos não inclusos. https://hwhxg.com/"
+    short: "XGUNNER é um controle light gun sem fio 2.4G com rastreamento infravermelho de 4 pontos para jogos de tiro em TVs e monitores modernos. Saiba mais: https://xgunner-lightgun.apps.grok.bot Comprar: https://hwhxg.com/",
+    social: "Todo mundo conhece um controle. Bem menos gente sabe que existe uma light gun sem fio.\n\nXGUNNER leva o tiro de arcade para a sala: 2.4G, infravermelho de 4 pontos, vibração e pacotes simples ou dual.\n\nÉ um controle, não uma arma, e não inclui jogos.\nSaiba mais: https://xgunner-lightgun.apps.grok.bot\nComprar: https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "Muita gente conhece controles. Pouca gente sabe que já existe uma light gun sem fio.\nIsto é o XGUNNER. Luzes nos quatro cantos, receptor ligado, mire um jogo de tiro.\nNão dispara nada. É só um controle.\nSaiba mais em xgunner-lightgun.apps.grok.bot e compre em hwhxg.com.",
+    forum: "Apresentação rápida: XGUNNER, controle light gun sem fio 2.4G com infravermelho de 4 pontos para jogos de tiro com mouse. O app ainda é Windows. Jogos não inclusos. Info: https://xgunner-lightgun.apps.grok.bot Loja: https://hwhxg.com/"
   }
 });

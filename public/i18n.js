@@ -11,7 +11,7 @@ window.XGUNNER_LANGS = [
 
 window.XGUNNER_I18N = {
   zh: {
-    menu: "菜单", language: "语言", buy: "立即购买", copy: "复制", copied: "已复制",
+    menu: "菜单", language: "语言", buy: "立即购买", copy: "复制", copied: "已复制", copyLink: "复制品牌站链接",
     navHome: "首页", navSetup: "安装", navFaq: "问答", navPress: "媒体资料", navKit: "传播工具包",
     kicker: "2.4G 无线射击游戏手柄",
     heroTitle: "街机光枪，现在可以无线上场。",
@@ -86,9 +86,9 @@ window.XGUNNER_I18N = {
     rule1Title: "先讲清楚品类", rule1Body: "第一句话就要让人知道：这是无线光枪游戏手柄，用来瞄准屏幕上的射击游戏。",
     rule2Title: "配真实产品图", rule2Body: "使用官方开箱图或实机游玩画面。避免战争场面和公共场所持握画面。",
     rule3Title: "把人带到官网", rule3Body: "购买和下载都指向 hwhxg.com，品牌拼写统一为 XGUNNER。",
-    short: "XGUNNER 是 2.4G 无线光枪游戏手柄。四点红外定位，支持现代电视和显示器上的射击游戏。官网：https://hwhxg.com/",
-    social: "游戏手柄大家都认识。无线光枪还很少有人知道。\n\nXGUNNER 把街机射击带回客厅：2.4G 无线、四点红外瞄准、震动反馈，还有单人和双人套装。\n\n这是游戏手柄，不是武器，也不含游戏。\n了解和购买：https://hwhxg.com/\n#XGUNNER #光枪 #街机 #游戏手柄",
-    video: "很多人知道游戏手柄，却不知道现在已经有无线光枪。\n这是 XGUNNER。把定位灯放到屏幕四角，插上接收器，就可以用光枪瞄准射击游戏。\n它不能发射任何东西，只是游戏手柄。\n想在客厅打一局街机射击，去 hwhxg.com 看 XGUNNER。",
-    forum: "介绍一款无线光枪手柄：XGUNNER。它用 2.4G 连接和四点红外定位，面向接受鼠标操作的射击游戏。配置软件目前是 Windows。需要自己准备游戏。官方商店和下载在 https://hwhxg.com/ 。如果有人在找有线方案以外的客厅光枪，可以看看这款。"
+    short: "XGUNNER 是 2.4G 无线光枪游戏手柄。四点红外定位，支持现代电视和显示器上的射击游戏。了解：https://xgunner-lightgun.apps.grok.bot 购买：https://hwhxg.com/",
+    social: "游戏手柄大家都认识。无线光枪还很少有人知道。\n\nXGUNNER 把街机射击带回客厅：2.4G 无线、四点红外瞄准、震动反馈，还有单人和双人套装。\n\n这是游戏手柄，不是武器，也不含游戏。\n了解：https://xgunner-lightgun.apps.grok.bot\n购买：https://hwhxg.com/\n#XGUNNER #光枪 #街机 #游戏手柄",
+    video: "很多人知道游戏手柄，却不知道现在已经有无线光枪。\n这是 XGUNNER。把定位灯放到屏幕四角，插上接收器，就可以用光枪瞄准射击游戏。\n它不能发射任何东西，只是游戏手柄。\n了解请打开 xgunner-lightgun.apps.grok.bot，购买请到 hwhxg.com。",
+    forum: "介绍一款无线光枪手柄：XGUNNER。它用 2.4G 连接和四点红外定位，面向接受鼠标操作的射击游戏。配置软件目前是 Windows。需要自己准备游戏。介绍页：https://xgunner-lightgun.apps.grok.bot 官方商店和下载：https://hwhxg.com/"
   }
 };

@@ -1,6 +1,6 @@
 Object.assign(window.XGUNNER_I18N, {
   ja: {
-    menu: "メニュー", language: "言語", buy: "購入する", copy: "コピー", copied: "コピーしました",
+    menu: "メニュー", language: "言語", buy: "購入する", copy: "コピー", copied: "コピーしました", copyLink: "ブランドサイトのリンクをコピー",
     navHome: "ホーム", navSetup: "セットアップ", navFaq: "FAQ", navPress: "プレス", navKit: "共有キット",
     kicker: "2.4G ワイヤレス射撃ゲームコントローラー",
     heroTitle: "アーケードの光線銃を、ケーブルなしで。",
@@ -75,13 +75,13 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "最初に種類を伝える", rule1Body: "最初の一文で、画面の射撃ゲームを狙うワイヤレス光線銃コントローラーだと伝えてください。",
     rule2Title: "実物写真を使う", rule2Body: "公式の開封写真か実際のプレイ画面を使ってください。",
     rule3Title: "公式ストアへ誘導", rule3Body: "購入とダウンロードは hwhxg.com へ。表記は XGUNNER。",
-    short: "XGUNNER は 2.4G ワイヤレス光線銃ゲームコントローラーです。4点赤外線で現代のテレビとモニターの射撃ゲームに使えます。公式ストア: https://hwhxg.com/",
-    social: "ゲームパッドは誰でも知っています。ワイヤレス光線銃はまだ知る人が少ない。\n\nXGUNNER はアーケード射撃をリビングへ戻します。2.4G、4点赤外線、振動、シングルとデュアル。\n\nこれはゲームコントローラーで、武器ではなく、ゲームも付属しません。\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "ゲームパッドは知っていても、ワイヤレス光線銃を知らない人は多い。\nこれが XGUNNER です。画面の四隅に位置灯を置き、レシーバーを挿せば射撃ゲームを狙えます。\n何も発射しません。ゲームコントローラーです。\nhwhxg.com で XGUNNER を見てください。",
-    forum: "ワイヤレス光線銃コントローラー XGUNNER の紹介です。2.4G と4点赤外線を使い、マウス照準の射撃ゲーム向けです。設定アプリは現在 Windows。ゲームは付属しません。https://hwhxg.com/"
+    short: "XGUNNER は 2.4G ワイヤレス光線銃ゲームコントローラーです。4点赤外線で現代のテレビとモニターの射撃ゲームに使えます。詳細: https://xgunner-lightgun.apps.grok.bot 購入: https://hwhxg.com/",
+    social: "ゲームパッドは誰でも知っています。ワイヤレス光線銃はまだ知る人が少ない。\n\nXGUNNER はアーケード射撃をリビングへ戻します。2.4G、4点赤外線、振動、シングルとデュアル。\n\nこれはゲームコントローラーで、武器ではなく、ゲームも付属しません。\n詳細: https://xgunner-lightgun.apps.grok.bot\n購入: https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "ゲームパッドは知っていても、ワイヤレス光線銃を知らない人は多い。\nこれが XGUNNER です。画面の四隅に位置灯を置き、レシーバーを挿せば射撃ゲームを狙えます。\n何も発射しません。ゲームコントローラーです。\n詳細は xgunner-lightgun.apps.grok.bot、購入は hwhxg.com。",
+    forum: "ワイヤレス光線銃コントローラー XGUNNER の紹介です。2.4G と4点赤外線を使い、マウス照準の射撃ゲーム向けです。設定アプリは現在 Windows。ゲームは付属しません。紹介: https://xgunner-lightgun.apps.grok.bot ストア: https://hwhxg.com/"
   },
   ko: {
-    menu: "메뉴", language: "언어", buy: "구매하기", copy: "복사", copied: "복사됨",
+    menu: "메뉴", language: "언어", buy: "구매하기", copy: "복사", copied: "복사됨", copyLink: "브랜드 사이트 링크 복사",
     navHome: "홈", navSetup: "설치", navFaq: "FAQ", navPress: "보도자료", navKit: "공유 키트",
     kicker: "2.4G 무선 슈팅 게임 컨트롤러",
     heroTitle: "아케이드 라이트건, 이제 무선으로.",
@@ -156,9 +156,9 @@ Object.assign(window.XGUNNER_I18N, {
     rule1Title: "먼저 종류를 말하기", rule1Body: "첫 문장에서 화면 슈팅 게임을 조준하는 무선 라이트건 컨트롤러라고 알려 주십시오.",
     rule2Title: "실제 제품 사진 사용", rule2Body: "공식 개봉 사진이나 실제 플레이 화면을 사용하십시오.",
     rule3Title: "공식 스토어로 연결", rule3Body: "구매와 다운로드는 hwhxg.com으로. 표기는 XGUNNER.",
-    short: "XGUNNER는 현대 TV와 모니터의 슈팅 게임을 위한 2.4G 무선 라이트건 게임 컨트롤러입니다. 4점 적외선 트래킹. 공식 스토어: https://hwhxg.com/",
-    social: "게임 패드는 누구나 압니다. 무선 라이트건은 아직 모르는 사람이 많습니다.\n\nXGUNNER는 아케이드 슈팅을 거실로 가져옵니다. 2.4G 무선, 4점 적외선, 진동, 싱글과 듀얼 팩.\n\n게임 컨트롤러이며 무기가 아니고 게임은 포함되지 않습니다.\nhttps://hwhxg.com/\n#XGUNNER #LightGun",
-    video: "게임 패드는 알아도 무선 라이트건은 모르는 사람이 많습니다.\n이것이 XGUNNER입니다. 화면 네 모서리에 위치 등을 두고 수신기를 꽂으면 슈팅 게임을 조준할 수 있습니다.\n아무것도 발사하지 않습니다. 게임 컨트롤러입니다.\nhwhxg.com에서 XGUNNER를 확인하세요.",
-    forum: "무선 라이트건 컨트롤러 XGUNNER를 소개합니다. 2.4G와 4점 적외선을 사용하며 마우스 조준 슈팅 게임용입니다. 설정 앱은 현재 Windows입니다. 게임은 포함되지 않습니다. https://hwhxg.com/"
+    short: "XGUNNER는 현대 TV와 모니터의 슈팅 게임을 위한 2.4G 무선 라이트건 게임 컨트롤러입니다. 4점 적외선 트래킹. 자세히: https://xgunner-lightgun.apps.grok.bot 구매: https://hwhxg.com/",
+    social: "게임 패드는 누구나 압니다. 무선 라이트건은 아직 모르는 사람이 많습니다.\n\nXGUNNER는 아케이드 슈팅을 거실로 가져옵니다. 2.4G 무선, 4점 적외선, 진동, 싱글과 듀얼 팩.\n\n게임 컨트롤러이며 무기가 아니고 게임은 포함되지 않습니다.\n자세히: https://xgunner-lightgun.apps.grok.bot\n구매: https://hwhxg.com/\n#XGUNNER #LightGun",
+    video: "게임 패드는 알아도 무선 라이트건은 모르는 사람이 많습니다.\n이것이 XGUNNER입니다. 화면 네 모서리에 위치 등을 두고 수신기를 꽂으면 슈팅 게임을 조준할 수 있습니다.\n아무것도 발사하지 않습니다. 게임 컨트롤러입니다.\n자세한 내용은 xgunner-lightgun.apps.grok.bot, 구매는 hwhxg.com.",
+    forum: "무선 라이트건 컨트롤러 XGUNNER를 소개합니다. 2.4G와 4점 적외선을 사용하며 마우스 조준 슈팅 게임용입니다. 설정 앱은 현재 Windows입니다. 게임은 포함되지 않습니다. 소개: https://xgunner-lightgun.apps.grok.bot 스토어: https://hwhxg.com/"
   }
 });
