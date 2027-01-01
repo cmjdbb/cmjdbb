@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>传播工具包 | XGUNNER</title>
+  <meta name="description" content="XGUNNER 多语言社交帖文、短视频脚本和社区介绍，可直接复制发布。">
+  <meta property="og:title" content="XGUNNER">
+  <meta property="og:image" content="/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="kit">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/"><img src="/images/logo.png" alt="XGUNNER"><span>XGUNNER</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n="menu">菜单</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/" data-i18n="navHome">首页</a></li>
+        <li><a href="/setup.html" data-i18n="navSetup">安装</a></li>
+        <li><a href="/faq.html" data-i18n="navFaq">问答</a></li>
+        <li><a href="/press.html" data-i18n="navPress">媒体资料</a></li>
+        <li><a href="/kit.html" aria-current="page" data-i18n="navKit">传播工具包</a></li>
+      </ul>
+      <div class="nav-tools">
+        <select class="lang" id="lang" aria-label="Language"></select>
+        <a class="btn btn-primary" href="https://hwhxg.com/shop/" target="_blank" rel="noopener" data-i18n="buy">立即购买</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="kitKicker">传播工具包</p>
+        <h1 data-i18n="kitTitle">复制、配图、发出去。</h1>
+        <p class="lead" data-i18n="kitLead">这些文案按当前页面语言显示。发布时请配官方产品图，并保留“游戏手柄、不是武器、不含游戏”的说明。不要在无关社区刷屏。</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap grid-2">
+        <article class="card">
+          <h3 data-i18n="kitShortTitle">短介绍</h3>
+          <div class="copy-block" id="copy-short" data-copy="short"></div>
+          <button class="btn btn-ghost copy-btn" type="button" data-target="copy-short" data-i18n="copy">复制</button>
+        </article>
+        <article class="card">
+          <h3 data-i18n="kitSocialTitle">社交帖文</h3>
+          <div class="copy-block" id="copy-social" data-copy="social"></div>
+          <button class="btn btn-ghost copy-btn" type="button" data-target="copy-social" data-i18n="copy">复制</button>
+        </article>
+        <article class="card">
+          <h3 data-i18n="kitVideoTitle">30 秒视频口播</h3>
+          <div class="copy-block" id="copy-video" data-copy="video"></div>
+          <button class="btn btn-ghost copy-btn" type="button" data-target="copy-video" data-i18n="copy">复制</button>
+        </article>
+        <article class="card">
+          <h3 data-i18n="kitForumTitle">社区介绍</h3>
+          <div class="copy-block" id="copy-forum" data-copy="forum"></div>
+          <button class="btn btn-ghost copy-btn" type="button" data-target="copy-forum" data-i18n="copy">复制</button>
+        </article>
+      </div>
+    </section>
+    <section class="section alt">
+      <div class="wrap">
+        <h2 data-i18n="ruleTitle">发布规则</h2>
+        <div class="grid-3">
+          <article class="card"><h3 data-i18n="rule1Title">先讲清楚品类</h3><p class="muted" data-i18n="rule1Body">第一句话就要让人知道：这是无线光枪游戏手柄，用来瞄准屏幕上的射击游戏。</p></article>
+          <article class="card"><h3 data-i18n="rule2Title">配真实产品图</h3><p class="muted" data-i18n="rule2Body">使用官方开箱图或实机游玩画面。避免战争场面和公共场所持握画面。</p></article>
+          <article class="card"><h3 data-i18n="rule3Title">把人带到官网</h3><p class="muted" data-i18n="rule3Body">购买和下载都指向 hwhxg.com，品牌拼写统一为 XGUNNER。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><strong>XGUNNER</strong><p data-i18n="footerAbout">XGUNNER 官方品牌宣传站。购买、软件下载和售后请前往 hwhxg.com。</p></div>
+      <div>
+        <p><a href="https://hwhxg.com/" target="_blank" rel="noopener">hwhxg.com</a></p>
+        <p><a href="https://discord.gg/RsJaPSPBGp" target="_blank" rel="noopener">Discord</a></p>
+      </div>
+      <div><p>Email: 353793668@qq.com</p><p data-i18n="footerSafety">游戏手柄，不是武器。</p></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" data-i18n="copied">已复制</div>
+  <script src="/i18n.js"></script>
+  <script src="/i18n-extra.js"></script>
+  <script src="/i18n-asia.js"></script>
+  <script src="/i18n-eu.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
